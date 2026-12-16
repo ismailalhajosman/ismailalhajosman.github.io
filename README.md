@@ -1,4 +1,4 @@
-# Ismail Haj Osman — Academic & Engineering Portfolio
+# Ismail Haj Osman - Academic & Engineering Portfolio
 
 Personal portfolio website built with HTML, CSS, and a small amount of JavaScript. It is designed to be hosted using GitHub Pages.
 
